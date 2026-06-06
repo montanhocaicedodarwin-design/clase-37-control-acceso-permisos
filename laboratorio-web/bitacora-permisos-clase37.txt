@@ -1,0 +1,32 @@
+BITÁCORA DE PERMISOS - CLASE 37
+
+Nombre: Darwin Montaño Caicedo
+Fecha: 05/06/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué significa el permiso -rw-rw-r--?
+Respuesta: Propietario y grupo modifican, otros solo leen
+
+2. ¿Qué significa chmod 777?
+Respuesta: Todos pueden leer, escribir y ejecutar.
+
+3. ¿Por qué 777 es riesgoso?
+Respuesta: Porque cualquiera puede leer, escribir y ejecutar
+
+4. ¿Qué permisos son más adecuados para un archivo .env?
+Respuesta: La informacioin quedo espuesta para que cualquiera, la manipulara
+
+5. ¿Por qué un archivo .env no debe estar dentro de una carpeta pública?
+Respuesta: Porque queda expuesto al publico ya que no lo podemos esconder, por que en lo poublico todo publico
+
+6. ¿Qué pasó cuando se simuló la exposición de config-expuesto.env?
+Respuesta: Salio config expuesto
+
+7. ¿Cómo se corrigió el problema?
+Respuesta: agregando los permisos adecuados
+
+8. ¿Qué relación tiene esto con Telegram, Node.js o n8n?
+Respuesta: Tienen mucha relacion por que son entorno de trabajo que se purden enlazar entre si.
+
+9. ¿Qué aprendí sobre mínimo privilegio?
+Respuesta: Aprendi que manejar una informacion y pretejaerla es muy importante ya que de eso depende la seguridad de si misma
